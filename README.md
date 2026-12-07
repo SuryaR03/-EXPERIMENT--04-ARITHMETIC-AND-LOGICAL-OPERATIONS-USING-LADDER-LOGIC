@@ -1,8 +1,8 @@
 # EXPERIMENT--04-ARITHMETIC-AND-LOGICAL-OPERATIONS-USING-LADDER-LOGIC
-#  NAME:
-# REGISTER NUMBER:
-# DEPARTMENT:
-# YEAR:
+#  NAME: SURYA R
+# REGISTER NUMBER: 212223110056
+# DEPARTMENT:CSE-IOT
+# YEAR: IV
 ## Aim:
 To understand and implement various arithmetic and logical operations in Programmable Logic Controller (PLC) ladder logic.
 
@@ -75,7 +75,16 @@ Test the arithmetic and logical operations with physical push buttons and observ
 Arithmetic Operations: Verify that the output shows correct results for addition, subtraction, multiplication, and division.
 Logical Operations: Confirm that the output behaves as expected based on the logical conditions (AND, OR, NOT).
 ##  Simulation Screenshots:
-(Add screenshots of the ladder logic and operation results in the simulation software.)
+
+<img width="1025" height="608" alt="image" src="https://github.com/user-attachments/assets/d849c5b1-a1ad-4bb3-affb-331c5a77e2ee" />
+
+<img width="877" height="415" alt="image" src="https://github.com/user-attachments/assets/4f72e230-0c52-4890-af8d-dad4d5a720ef" />
+
+<img width="1382" height="767" alt="image" src="https://github.com/user-attachments/assets/fb0a0c36-3740-49cd-8066-c129f0719cf9" />
+
+<img width="1275" height="605" alt="image" src="https://github.com/user-attachments/assets/026251e3-022d-4bb1-b9af-3a3e1ec7a463" />
+
+<img width="1497" height="371" alt="image" src="https://github.com/user-attachments/assets/dedf251b-d051-408f-bc2a-a50b99976e05" />
 
 ## Results:
 The ladder logic programs for various arithmetic and logical operations were successfully implemented and tested. The outputs were as expected, demonstrating correct calculation and logical decision-making capabilities. This experiment illustrates the essential role of arithmetic and logical functions in automated processes.
